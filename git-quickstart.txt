@@ -1,0 +1,4 @@
+"Git quick start"
+git status displays the branch and current status of it
+git add includes files for the commit
+git commit applies the changes from the add to the current branch
